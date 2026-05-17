@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Quantization artifacts (huge)
+gguf/
+*.gguf
+hf_cache/
+models/
+
+# Bench outputs
+results.json
+results.png
+*.log
+
+# Data
+data/
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
